@@ -2,10 +2,10 @@ import { Pool } from "pg/lib";
 // import { config } from "../../next.config";
 
 const pool = new Pool({
-    connectionString: process.env.NEXT_PUBLIC_DATABASE_URL,
+    connectionString: process.env.DATABASE_URL,
     ssl: {
         rejectUnauthorized: true,
-        ca: process.env.NEXT_PUBLIC_CERT,
+        ca: process.env.CERT,
     },
 });
 
